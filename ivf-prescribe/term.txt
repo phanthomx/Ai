@@ -1,0 +1,14 @@
+
+Terminal 1
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python create_admin.py
+python app.py
+
+terminal 2
+npm install jspdf
+npm run dev
+
+terminal 3
+ollama run llama3.2 (this will take time)
